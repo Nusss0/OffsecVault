@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stevanus Agustaf Wongso - CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0.40in 0.48in 0.40in 0.48in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Times New Roman", "Georgia", serif;
+      font-size: 9.5pt;
+      line-height: 1.23;
+      color: #000000;
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+      text-underline-offset: 1.5px;
+    }
+
+    a.plain-link {
+      text-decoration: none;
+    }
+
+    code {
+      font-family: "SFMono-Regular", "Menlo", "Consolas", monospace;
+      font-size: 8.4pt;
+      white-space: nowrap;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Header — exact Tiketcom template style */
+    .header {
+      text-align: center;
+      margin-bottom: 5.5pt;
+    }
+
+    .header h1 {
+      font-size: 25.5pt;
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 2.5pt;
+      letter-spacing: 0.2pt;
+    }
+
+    .header .contact-line {
+      font-size: 9.0pt;
+      line-height: 1.32;
+    }
+
+    /* Section Titles — Tiketcom non-bold scshape + thin rule */
+    .section {
+      margin-top: 7pt;
+    }
+
+    .section-title {
+      font-size: 10.4pt;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.75pt;
+      border-bottom: 0.65pt solid #000000;
+      padding-bottom: 0.9pt;
+      margin-bottom: 3.3pt;
+    }
+
+    .profile-text {
+      font-size: 9.4pt;
+      line-height: 1.24;
+      text-align: left;
+    }
+
+    /* Headings & Roles — exact \cvheading, \cvrole, \project */
+    .entry {
+      margin-bottom: 3.8pt;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+
+    .heading-left {
+      font-weight: 700;
+      font-size: 9.5pt;
+    }
+
+    .heading-left .tech {
+      font-weight: 400;
+    }
+
+    .heading-left .tech em {
+      font-style: italic;
+    }
+
+    .heading-right {
+      font-size: 9.25pt;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .role-left,
+    .role-right {
+      font-style: italic;
+      font-size: 9.25pt;
+    }
+
+    .role-right {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .coursework {
+      font-size: 9.0pt;
+      line-height: 1.22;
+      margin-top: 1.5pt;
+    }
+
+    /* Bullet Lists — exact cvitems */
+    ul.cvitems {
+      margin-top: 1.4pt;
+      margin-left: 13pt;
+      padding-left: 0;
+      margin-bottom: 2.2pt;
+    }
+
+    ul.cvitems:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.cvitems li {
+      font-size: 9.25pt;
+      line-height: 1.22;
+      margin-bottom: 1.2pt;
+    }
+
+    ul.cvitems li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Publications — exact \publication tabularx layout */
+    .pub-entry {
+      margin-bottom: 3.2pt;
+    }
+
+    .pub-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .pub-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+      font-size: 9.3pt;
+      line-height: 1.22;
+    }
+
+    .pub-title {
+      font-weight: 700;
+    }
+
+    .pub-meta {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Skills — exact Tiketcom Skills layout */
+    .skills-block {
+      font-size: 9.25pt;
+      line-height: 1.25;
+    }
+
+    .skills-line {
+      margin-bottom: 1.4pt;
+    }
+
+    .skills-line:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Stevanus Agustaf Wongso</h1>
+    <div class="contact-line">
+      +62 812-6070-0278 |
+      <a href="mailto:stevanus610@gmail.com">stevanus610@gmail.com</a> |
+      <a href="https://www.linkedin.com/in/stevanus-agustaf-wongso-801b70311/">LinkedIn</a> |
+      <a href="https://github.com/Nusss0">GitHub</a> |
+      <a href="https://pwn.college/hacker/Anomaly123">pwn.college</a> |
+      <a href="https://profile.hackthebox.com/profile/019dcdf6-43d4-7337-9563-4b844bbca551">Hack The Box</a>
+    </div>
+    <div class="contact-line">
+      Bandung, Indonesia
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <div class="section">
+    <div class="section-title">Profile</div>
+    <div class="profile-text">
+      Third-year Informatics Engineering student at Institut Teknologi Bandung with a strong foundation in <span class="nowrap">low-level</span> systems and an active focus on offensive and application security. Through systems coursework and <span class="nowrap">hands-on</span> security labs, I enjoy understanding how software works under the hood to find, analyze, and fix vulnerabilities.
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left">Institut Teknologi Bandung</span>
+        <span class="heading-right">Bandung, Indonesia</span>
+      </div>
+      <div class="row">
+        <span class="role-left">Informatics Engineering | GPA: 3.63/4.00</span>
+        <span class="role-right">Jul. 2024 to 2028 (Expected)</span>
+      </div>
+      <div class="coursework">
+        <em>Relevant Coursework:</em> Operating Systems, Computer Networks &amp; Network Security, Database Systems, Parallel &amp; Distributed Systems, Compilers, Algorithm Strategies, Web-Based Development, Discrete Mathematics.
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFENSIVE SECURITY & CTF -->
+  <div class="section">
+    <div class="section-title">Offensive Security &amp; CTF</div>
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left"><a class="plain-link" href="https://github.com/Nusss0/OffsecVault">OffsecVault</a> <span class="tech">| <em>Python, x86-64 ASM, Bash, GDB, Burp Suite</em></span></span>
+        <span class="heading-right">2025 to Present | <a href="https://github.com/Nusss0/OffsecVault">Repo</a></span>
+      </div>
+      <div class="row">
+        <span class="role-left">pwn.college | PortSwigger Web Security Academy | Hack The Box | GEMASTIK</span>
+        <span class="role-right">Online</span>
+      </div>
+      <ul class="cvitems">
+        <li>Maintain an offensive security knowledge base documenting binary exploitation (shellcode engineering, PIE bypass, control-flow hijacking, syscall smuggling), web security (SQL injection, authentication flaws), and CTF write-ups across pwn.college, PortSwigger, OverTheWire, Hack The Box, and GEMASTIK.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SELECTED PROJECTS -->
+  <div class="section">
+    <div class="section-title">Selected Projects</div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left">PostgreSQL Management Web Application <span class="tech">| <em>Go, TypeScript, PostgreSQL, CodeQL, k6</em></span></span>
+        <span class="heading-right">Oct. to Nov. 2026</span>
+      </div>
+      <ul class="cvitems">
+        <li>Set up GitHub CodeQL SAST in CI/CD for the Go and TypeScript codebase, then triaged and resolved <code>go/log-injection</code> (CWE-117) findings through structured log input sanitization.</li>
+        <li>Authored a multi-stage Grafana k6 stress-testing script to evaluate API latency, database contention, and asynchronous job recovery under peak load.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left"><a class="plain-link" href="https://github.com/Nusss0">OSaka &amp; Cisco-Lite</a> <span class="tech">| <em>C, x86 Assembly, Linux</em></span></span>
+        <span class="heading-right">2025 to 2026 | <a href="https://github.com/Nusss0">Repo</a></span>
+      </div>
+      <ul class="cvitems">
+        <li>Co-developed <strong>OSaka</strong>, a custom operating system built from scratch in C and Assembly covering memory layout, interrupts, and system calls, strengthening Linux internals analysis and binary exploitation fundamentals.</li>
+        <li>Co-developed <strong>Cisco-Lite</strong>, a <span class="nowrap">low-level</span> network simulation in C covering packet framing, routing, and transport protocols to deepen packet-level inspection and network security fundamentals.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left"><a class="plain-link" href="https://github.com/Nusss0/Tubes-IF2224-ArionCompiler">ArionCompiler</a> <span class="tech">| <em>C++</em></span></span>
+        <span class="heading-right">Jun. 2026 | <a href="https://github.com/Nusss0/Tubes-IF2224-ArionCompiler">Repo</a></span>
+      </div>
+      <ul class="cvitems">
+        <li>Built a compiler frontend implementing a DFA-based Lexical Analyzer (32 keywords, literals, operators), Recursive Descent Parser, and Semantic AST, reinforcing static code analysis and source-code auditing fundamentals.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PUBLICATIONS -->
+  <div class="section">
+    <div class="section-title">Publications</div>
+    <div class="pub-entry">
+      <div class="pub-row">
+        <span class="pub-title">Applying Dynamic Programming to the Multiple-Choice Knapsack Problem for Optimizing Armor Loadouts in Elden Ring</span>
+        <span class="pub-meta">Jun. 2026 | <a href="https://github.com/Nusss0/EldenRing-Armor-Optimizer">Code</a></span>
+      </div>
+      <ul class="cvitems">
+        <li>IF2211 Algorithm Strategies course paper formulating armor loadout optimization under weight constraints as a Multiple-Choice Knapsack Problem, accompanied by a Python solver.</li>
+      </ul>
+    </div>
+    <div class="pub-entry">
+      <div class="pub-row">
+        <span class="pub-title">Algebraic Cryptanalysis of Advanced Encryption Standard Using Polynomial System Modeling</span>
+        <span class="pub-meta">Dec. 2025</span>
+      </div>
+      <ul class="cvitems">
+        <li>IF2123 Linear Algebra and Geometry course paper modeling AES S-box transformations and round structures as multivariate polynomial equation systems.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- LEADERSHIP AND COMMUNITY -->
+  <div class="section">
+    <div class="section-title">Leadership and Community</div>
+    <div class="entry" style="margin-bottom: 3pt;">
+      <div class="row">
+        <span class="heading-left">Keluarga Mahasiswa Buddhis (KMB) Dhammanano ITB</span>
+        <span class="heading-right">Bandung, Indonesia</span>
+      </div>
+      <div class="row">
+        <span class="role-left">Head of Project Supervision Division (Jun. 2026 to Present) | Fundraising Staff (Apr. to Oct. 2025)</span>
+        <span class="role-right">Oct. 2024 to Present</span>
+      </div>
+      <ul class="cvitems">
+        <li>Lead project supervision and cross-division coordination for student organization programs; previously supported fundraising operations for organizational events.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <span class="heading-left">Himpunan Mahasiswa Informatika (HMIF) ITB <span class="tech">&mdash; <em>Active Member</em></span></span>
+        <span class="heading-right">2025 to Present</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-block">
+      <div class="skills-line"><strong>Security Domains:</strong> Penetration testing, vulnerability assessment, web AppSec (SQLi, authentication flaws, CWE-117), binary exploitation (buffer overflow, shellcode, PIE/ASLR/NX/Canary, ROP, format string), SAST (CodeQL), network enumeration, cryptography</div>
+      <div class="skills-line"><strong>Security Tools:</strong> Burp Suite, Nmap, Metasploit, Wireshark/tshark, GDB (GEF), pwntools, ROPgadget, Gobuster, CrackMapExec, Impacket, Netcat, CodeQL</div>
+      <div class="skills-line"><strong>Programming:</strong> C, C++, Python, Go, TypeScript, Java, x86-64 Assembly, Bash, Perl, SQL</div>
+      <div class="skills-line"><strong>Systems &amp; Dev Tools:</strong> Linux (Kali, <code>i3</code>, <code>tmux</code>, <code>vim</code>), Docker, Git, GitHub Actions, Grafana k6, PostgreSQL, React</div>
+      <div class="skills-line"><strong>Spoken Languages:</strong> Bahasa Indonesia (Native), English (Proficient)</div>
+    </div>
+  </div>
+
+</body>
+</html>

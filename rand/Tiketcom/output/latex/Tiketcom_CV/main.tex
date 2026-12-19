@@ -1,0 +1,188 @@
+% Jonathan Kris Wicaksono
+% Compile with pdfLaTeX or XeLaTeX.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.50in,top=0.43in,bottom=0.45in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\fontsize{12}{14}\selectfont\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\newcommand{\cvheading}[2]{\noindent\textbf{#1}\hfill{#2}\par}
+\newcommand{\cvrole}[2]{\noindent\textit{#1}\hfill\textit{#2}\par}
+\newcommand{\project}[4]{\cvheading{\href{#2}{#1} \textnormal{$|$ \emph{#3}}}{#4 $|$ \href{#2}{\underline{Repo}}}}
+\newenvironment{cvitems}{\begin{itemize}[leftmargin=1.25em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt]}{\end{itemize}\vspace{3pt}}
+\newcommand{\publication}[4]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hyphenpenalty=10000}X@{\hspace{1em}}r@{}}%
+  \textbf{#1} & #2 $|$ \href{#3}{\underline{#4}}%
+  \end{tabularx}\par\vspace{-2pt}}
+\hypersetup{
+  pdftitle={Jonathan Kris Wicaksono - CV - tiket.com SDET Internship},
+  pdfauthor={Jonathan Kris Wicaksono},
+  pdfsubject={Java, JUnit, test case design, application debugging, and automated testing}
+}
+\begin{document}
+\begin{center}
+  {\fontsize{28}{30}\selectfont\textbf{Jonathan Kris Wicaksono}}\\[3pt]
+  {\small +62 852-1317-1175 $|$
+  \href{mailto:jonathankw2005@gmail.com}{\underline{jonathankw2005@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/jonathan-kris/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/Joji0}{\underline{GitHub}} $|$
+  \href{https://codeforces.com/profile/jonathankw2005}{\underline{Codeforces}}}\\[1pt]
+  {\small Bandung, Indonesia}
+\end{center}
+\vspace{-7pt}
+\fontsize{10.25}{11.7}\selectfont
+
+\section{Profile}
+Third-year Informatics Engineering student at Institut Teknologi Bandung with Java and JUnit experience from team projects. I have updated tests after refactoring, fixed bugs in application logic, and designed test cases for programming competitions. I am applying for the SDET internship at tiket.com to contribute to software testing and develop my test automation skills.
+
+\section{Education}
+\cvheading{Institut Teknologi Bandung}{Bandung, Indonesia}
+\cvrole{Informatics Engineering $|$ GPA: 3.89/4.00}{Jul. 2024 to 2028 (Expected)}
+
+\section{Competitive Programming}
+\cvheading{\href{https://codeforces.com/profile/jonathankw2005}{Codeforces $|$ jonathankw2005}}{Oct. 2024 to Present $|$ \href{https://github.com/Joji0/Codeforces}{\underline{Repo}}}
+\cvrole{Expert $|$ Peak rating: 1709}{Online}
+\begin{cvitems}
+  \item Solved 1,800+ problems on Codeforces across dynamic programming, graph theory, combinatorics, number theory, and advanced data structures.
+  \item Apply algorithm design, complexity analysis, and edge-case testing to contest solutions and reusable C++ implementations.
+\end{cvitems}
+
+\section{Selected Projects}
+\project{Nimonscatan}{https://github.com/Joji0/Nimonscatan}{Java 21, JavaFX, Maven, JUnit}{May to Jun. 2026}
+\begin{cvitems}
+  \item Co-developed a Catan-inspired desktop game in a team of five. Created a \texttt{GameFacade} so the JavaFX interface could call game logic for actions such as building roads and playing cards.
+  \item Updated JUnit tests for card effects and command execution after refactoring. The project suite passed all 54 tests in a local Maven run.
+\end{cvitems}
+
+\project{AturLah Linear Algebra Calculator}{https://github.com/Joji0/Linear-Algebra-Matrix-Calculator}{Java 17, Maven}{Oct. 2025}
+\begin{cvitems}
+  \item Co-developed a command-line calculator in a team of three. Implemented polynomial interpolation and the CLI flow for entering points and displaying the resulting polynomial.
+  \item Added test inputs and expected outputs for matrix operations and linear systems. Fixed decimal parsing to accept commas and periods.
+\end{cvitems}
+
+\project{Nimonspoli}{https://github.com/Joji0/Nimonspoli}{C++17, raylib, GNU Make}{Apr. 2026}
+\begin{cvitems}
+  \item Co-developed a Monopoly-inspired game with terminal and graphical interfaces. Used a shared C++ base class to model board spaces such as jail and card tiles.
+  \item Fixed bugs in how the game handled unpaid fees, selling assets to cover debts, and bankruptcy.
+\end{cvitems}
+
+\project{VoidAutoKey}{https://github.com/Joji0/VoidAutoKey}{Python, FastAPI, Next.js, TypeScript}{Aug. 2026}
+\begin{cvitems}
+  \item Built an Indonesian text editor with React, autocomplete, and spell checking. Implemented 11 FastAPI endpoints and used Pydantic to validate request data.
+  \item Used a trie to look up word prefixes in a dictionary of 78,345 entries for autocomplete.
+\end{cvitems}
+
+\project{CP-Library}{https://github.com/Joji0/CP-Library}{C++17, GitHub Actions, Library Checker}{2025 to 2026}
+\begin{cvitems}
+  \item Built a reusable C++ library for data structures, graph algorithms, and modular arithmetic. Added online judge tests and configured GitHub Actions to run verification on pushes and pull requests.
+\end{cvitems}
+
+\project{Automemoir}{https://github.com/Joji0/Automemoir-Pattern-Matcher}{TypeScript, Chromium Manifest V3}{May 2026}
+\begin{cvitems}
+  \item Co-developed a browser extension that filters keywords in webpage text and text extracted from images. Implemented the matching logic and text normalization in a three-person team.
+\end{cvitems}
+
+\section{Skills}
+\textbf{Programming:} Java, C++, Python, TypeScript, JavaScript, Go, C, SQL\\
+\textbf{Application Development:} JavaFX, REST APIs, FastAPI, Pydantic, React, Next.js\\
+\textbf{Testing and Tools:} JUnit, test case design, Maven, GitHub Actions (CI), Git, GNU Make, Linux/Bash\\
+\textbf{Foundations:} Object-oriented programming, data structures and algorithms\\
+\textbf{Spoken Languages:} Bahasa Indonesia (Native), English (Proficient)
+
+\newpage
+
+\section{Experience}
+\cvheading{Comlabs-USDI ITB}{Bandung, Indonesia}
+\cvrole{Computational Thinking Problem Setter}{Sep. 2026 to Present}
+\begin{cvitems}
+  \item Develop problems that assess structured reasoning and computational thinking for programming education.
+\end{cvitems}
+
+\cvheading{Computational Science and Engineering Laboratory, ITB}{Bandung, Indonesia}
+\cvrole{Laboratory Assistant}{Aug. 2026 to Present}
+\begin{cvitems}
+  \item Guide students through scientific computing and modeling labs. Help them verify numerical results and debug their implementations.
+  \item Evaluate student implementations with instructors using shared grading rubrics.
+\end{cvitems}
+
+\cvheading{ARKAVIDIA}{Bandung, Indonesia}
+\cvrole{Competitive Programming Problem Setter}{Oct. 2025 to Mar. 2026}
+\begin{cvitems}
+  \item Wrote contest problems, reference solutions, and input validators. Designed test cases to catch incorrect solutions and submissions that exceeded time or memory limits.
+  \item Monitored the judging system on site during the final rounds.
+\end{cvitems}
+
+\cvheading{Comlabs-USDI ITB}{Bandung, Indonesia}
+\cvrole{Computational Thinking Laboratory Assistant}{Sep. 2025 to Dec. 2025}
+\begin{cvitems}
+  \item Mentored students in Python and problem-solving. Reviewed their code, explained algorithmic errors, and evaluated implementations.
+\end{cvitems}
+
+\cvheading{Himpunan Mahasiswa Informatika (HMIF) ITB}{Bandung, Indonesia}
+\cvrole{Competition and Community Staff}{Jun. 2026 to Present}
+\begin{cvitems}
+  \item Facilitate HMIF's competitive programming community, organize practice sessions, and coordinate algorithm workshops.
+\end{cvitems}
+
+\cvheading{Himpunan Mahasiswa Informatika (HMIF) ITB}{Bandung, Indonesia}
+\cvrole{Academic Intern Staff}{Oct. 2025 to Mar. 2026}
+\begin{cvitems}
+  \item Organized study resources and academic documentation and assisted with peer mentoring sessions and academic workshops.
+\end{cvitems}
+
+\section{Leadership and Community}
+\cvheading{TPB Cup Chess Tournament $|$ Persatuan Catur Mahasiswa ITB}{Bandung, Indonesia}
+\cvrole{Manager of Operations}{Nov. 2024 to Apr. 2025}
+\begin{cvitems}
+  \item Managed on-site equipment logistics and tournament scheduling for the TPB Cup chess tournament.
+\end{cvitems}
+\cvheading{Persatuan Catur Mahasiswa ITB}{Bandung, Indonesia}
+\cvrole{Welfare and Appreciation Staff}{Dec. 2024 to Oct. 2025}
+\begin{cvitems}
+  \item Coordinated appreciation programs and milestone celebrations, including recognition for tournament participation and graduations.
+\end{cvitems}
+
+\section{Publications}
+\publication{Computing Chromatic Polynomial via Dynamic Programming and Lagrange Interpolation}{Jun. 2026}{https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2025-2026/Makalah2026/13524023_Jonathan\%20Kris\%20Wicaksono_Computing\%20Chromatic\%20Polynomial\%20via\%20Dynamic\%20Programming\%20and\%20Lagrange\%20Interpolation.pdf}{Paper}
+\begin{cvitems}
+  \item IF2211 Algorithm Strategies course paper on subset DP and Lagrange interpolation, with C++17 benchmarks and a presentation video. \href{https://github.com/Joji0/Chromatic-Polynomial}{\underline{Code}}
+\end{cvitems}
+
+\publication{Efficient Evaluation of Linear Recurrence Sequences via Linear Algebra}{Dec. 2025}{https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2025-2026/Makalah/Makalah-IF2023-Algeo-2025\%20(27).pdf}{Paper}
+\begin{cvitems}
+  \item IF2123 Linear Algebra and Geometry course paper on using companion matrices and binary exponentiation to evaluate order-$k$ recurrences in $O(k^3\log n)$ time.
+\end{cvitems}
+
+\publication{Greedy vs Backtracking: A Comparative Study of Graph Vertex Coloring Algorithms with C++ Implementations}{Jun. 2025}{https://informatika.stei.itb.ac.id/~rinaldi.munir/Matdis/2024-2025-2/Makalah2025/Makalah-Matdis-2025-IF-ITB\%20\%2830\%29.pdf}{Paper}
+\begin{cvitems}
+  \item IF1220 Discrete Mathematics course paper: benchmarked Backtracking, Basic Greedy, and DSatur across graph families to compare scalability and coloring quality. \href{https://github.com/Joji0/Graph-Coloring-Comparison}{\underline{Code}}
+\end{cvitems}
+
+\section{Achievements and Awards}
+\textbf{Finalist} $|$ HoloCode Hology 9.0, Universitas Brawijaya \hfill Oct. 2026\\
+\textbf{Finalist} $|$ COMPFEST Senior Competitive Programming Contest, Universitas Indonesia \hfill Sep. 2026\\
+\textbf{Finalist} $|$ Competitive Programming Veternity Beraksi, UPN Veteran Yogyakarta \hfill Aug. 2026\\
+\textbf{4th Place} $|$ Competitive Programming Gunadarma Code Week 2.0 \hfill Jun. 2026\\
+\textbf{2nd Place} $|$ Competitive Programming Informatics Festival 6.0 \hfill May 2026\\
+\textbf{Honorable Mention} $|$ ICPC Asia Jakarta Onsite Regional Contest \hfill Nov. 2025\\
+\textbf{Provincial Stage Participant} $|$ National Science Olympiad (OSN), Mathematics \hfill 2023\\
+\textbf{Bronze Medal} $|$ Global Business Mathematics Olympiad \hfill Sep. 2022
+
+\end{document}

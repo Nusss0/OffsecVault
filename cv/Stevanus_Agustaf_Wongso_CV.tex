@@ -1,0 +1,117 @@
+% Stevanus Agustaf Wongso
+% Based on Tiketcom CV template (A4, Latin Modern, ATS-friendly)
+% Compile with pdfLaTeX or XeLaTeX (e.g., Overleaf or local TeX Live).
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.48in,top=0.40in,bottom=0.40in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\fontsize{11.5}{13.5}\selectfont\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{3.5pt}
+\newcommand{\cvheading}[2]{\noindent\textbf{#1}\hfill{#2}\par}
+\newcommand{\cvrole}[2]{\noindent\textit{#1}\hfill\textit{#2}\par}
+\newcommand{\project}[4]{\cvheading{\href{#2}{#1} \textnormal{$|$ \emph{#3}}}{#4 $|$ \href{#2}{\underline{Repo}}}}
+\newcommand{\projectnolink}[3]{\cvheading{#1 \textnormal{$|$ \emph{#2}}}{#3}}
+\newenvironment{cvitems}{\begin{itemize}[leftmargin=1.25em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt]}{\end{itemize}\vspace{3pt}}
+\newcommand{\publication}[4]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hyphenpenalty=10000}X@{\hspace{1em}}r@{}}%
+  \textbf{#1} & #2 $|$ \href{#3}{\underline{#4}}%
+  \end{tabularx}\par\vspace{-2pt}}
+\newcommand{\publicationnolink}[2]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hyphenpenalty=10000}X@{\hspace{1em}}r@{}}%
+  \textbf{#1} & #2%
+  \end{tabularx}\par\vspace{-2pt}}
+\hypersetup{
+  pdftitle={Stevanus Agustaf Wongso - CV},
+  pdfauthor={Stevanus Agustaf Wongso},
+  pdfsubject={Offensive Security, Application Security, Penetration Testing, Binary Exploitation, Systems Engineering}
+}
+\begin{document}
+\begin{center}
+  {\fontsize{28}{30}\selectfont\textbf{Stevanus Agustaf Wongso}}\\[3pt]
+  {\small +62 812-6070-0278 $|$
+  \href{mailto:stevanus610@gmail.com}{\underline{stevanus610@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/stevanus-agustaf-wongso-801b70311/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/Nusss0}{\underline{GitHub}} $|$
+  \href{https://pwn.college/hacker/Anomaly123}{\underline{pwn.college}} $|$
+  \href{https://profile.hackthebox.com/profile/019dcdf6-43d4-7337-9563-4b844bbca551}{\underline{Hack The Box}}}\\[1pt]
+  {\small Bandung, Indonesia}
+\end{center}
+\vspace{-7pt}
+\fontsize{9.8}{11.3}\selectfont
+
+\section{Profile}
+Third-year Informatics Engineering student at Institut Teknologi Bandung with a strong foundation in low-level systems and an active focus on offensive and application security. Through systems coursework and hands-on security labs, I enjoy understanding how software works under the hood to find, analyze, and fix vulnerabilities.
+
+\section{Education}
+\cvheading{Institut Teknologi Bandung}{Bandung, Indonesia}
+\cvrole{Informatics Engineering $|$ GPA: 3.63/4.00}{Jul. 2024 to 2028 (Expected)}
+{\small\textit{Relevant Coursework:} Operating Systems, Computer Networks \& Network Security, Database Systems, Parallel \& Distributed Systems, Compilers, Algorithm Strategies, Web-Based Development, Discrete Mathematics.}\par\vspace{1pt}
+
+\section{Offensive Security \& CTF}
+\cvheading{\href{https://github.com/Nusss0/OffsecVault}{OffsecVault} \textnormal{$|$ \emph{Python, x86-64 ASM, Bash, GDB, Burp Suite}}}{2025 to Present $|$ \href{https://github.com/Nusss0/OffsecVault}{\underline{Repo}}}
+\cvrole{pwn.college $|$ PortSwigger Web Security Academy $|$ Hack The Box $|$ GEMASTIK}{Online}
+\begin{cvitems}
+  \item Maintain an offensive security knowledge base documenting binary exploitation (shellcode engineering, PIE bypass, control-flow hijacking, syscall smuggling), web security (SQL injection, authentication flaws), and CTF write-ups across pwn.college, PortSwigger, OverTheWire, Hack The Box, and GEMASTIK.
+\end{cvitems}
+
+\section{Selected Projects}
+\projectnolink{PostgreSQL Management Web Application}{Go, TypeScript, PostgreSQL, CodeQL, k6}{Oct. to Nov. 2026}
+\begin{cvitems}
+  \item Set up GitHub CodeQL SAST in CI/CD for the Go and TypeScript codebase, then triaged and resolved \texttt{go/log-injection} (CWE-117) findings through structured log input sanitization.
+  \item Authored a multi-stage Grafana k6 stress-testing script to evaluate API latency, database contention, and asynchronous job recovery under peak load.
+\end{cvitems}
+
+\project{OSaka \& Cisco-Lite}{https://github.com/Nusss0}{C, x86 Assembly, Linux}{2025 to 2026}
+\begin{cvitems}
+  \item Co-developed \textbf{OSaka}, a custom operating system built from scratch in C and Assembly covering memory layout, interrupts, and system calls, strengthening Linux internals analysis and binary exploitation fundamentals.
+  \item Co-developed \textbf{Cisco-Lite}, a low-level network simulation in C covering packet framing, routing, and transport protocols to deepen packet-level inspection and network security fundamentals.
+\end{cvitems}
+
+\project{ArionCompiler}{https://github.com/Nusss0/Tubes-IF2224-ArionCompiler}{C++}{Jun. 2026}
+\begin{cvitems}
+  \item Built a compiler frontend implementing a DFA-based Lexical Analyzer (32 keywords, literals, operators), Recursive Descent Parser, and Semantic AST, reinforcing static code analysis and source-code auditing fundamentals.
+\end{cvitems}
+
+\section{Publications}
+\publication{Applying Dynamic Programming to the Multiple-Choice Knapsack Problem for Optimizing Armor Loadouts in Elden Ring}{Jun. 2026}{https://github.com/Nusss0/EldenRing-Armor-Optimizer}{Code}
+\begin{cvitems}
+  \item IF2211 Algorithm Strategies course paper formulating armor loadout optimization under weight constraints as a Multiple-Choice Knapsack Problem, accompanied by a Python solver.
+\end{cvitems}
+\publicationnolink{Algebraic Cryptanalysis of Advanced Encryption Standard Using Polynomial System Modeling}{Dec. 2025}
+\begin{cvitems}
+  \item IF2123 Linear Algebra and Geometry course paper modeling AES S-box transformations and round structures as multivariate polynomial equation systems.
+\end{cvitems}
+
+\section{Leadership and Community}
+\cvheading{Keluarga Mahasiswa Buddhis (KMB) Dhammanano ITB}{Bandung, Indonesia}
+\cvrole{Head of Project Supervision Division (Jun. 2026 to Present) $|$ Fundraising Staff (Apr. to Oct. 2025)}{Oct. 2024 to Present}
+\begin{cvitems}
+  \item Lead project supervision and cross-division coordination for student organization programs; previously supported fundraising operations for organizational events.
+\end{cvitems}
+\cvheading{Himpunan Mahasiswa Informatika (HMIF) ITB \textnormal{--- \emph{Active Member}}}{2025 to Present}
+
+\section{Skills}
+\textbf{Security Domains:} Penetration testing, vulnerability assessment, web AppSec (SQLi, authentication flaws, CWE-117), binary exploitation (buffer overflow, shellcode, PIE/ASLR/NX/Canary, ROP, format string), SAST (CodeQL), network enumeration, cryptography\\
+\textbf{Security Tools:} Burp Suite, Nmap, Metasploit, Wireshark/tshark, GDB (GEF), pwntools, ROPgadget, Gobuster, CrackMapExec, Impacket, Netcat, CodeQL\\
+\textbf{Programming:} C, C++, Python, Go, TypeScript, Java, x86-64 Assembly, Bash, Perl, SQL\\
+\textbf{Systems \& Dev Tools:} Linux (Kali, \texttt{i3}, \texttt{tmux}, \texttt{vim}), Docker, Git, GitHub Actions, Grafana k6, PostgreSQL, React\\
+\textbf{Spoken Languages:} Bahasa Indonesia (Native), English (Proficient)
+
+\end{document}
