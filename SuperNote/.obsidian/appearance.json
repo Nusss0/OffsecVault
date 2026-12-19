@@ -2,5 +2,6 @@
   "translucency": true,
   "enabledCssSnippets": [
     "Tables"
-  ]
+  ],
+  "showRibbon": true
 }
